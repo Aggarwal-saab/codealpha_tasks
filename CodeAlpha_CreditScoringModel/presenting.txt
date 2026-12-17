@@ -1,0 +1,17 @@
+hii my self mr. chetan aggarwal and today we are going to see our credit scoring project .
+
+Day 1: Understand the project from scratch
+1. What is credit scoring ?
+2. Understand the machine learning approach
+Our project uses Supervised Machine Learning – Classification.
+Let's understand both terms.
+Supervised Learning: A machine learning technique in which a model learns from labelled training data. The dataset contains input information along with the correct answers.
+Classification: A supervised learning task in which a model predicts a category or class.
+
+We will use the Statlog (German Credit Data) dataset from the UCI Machine Learning Repository.
+Open official UCI dataset
+
+Day 3 — Exploratory Data Analysis (EDA)
+1. What is Exploratory Data Analysis?
+Definition: Exploratory Data Analysis (EDA) is the process of examining and analyzing a dataset using statistical methods and visualizations to understand its structure, identify patterns, detect unusual values, and discover relationships between different variables.
+In simple language, EDA helps us understand our data before training a machine learning model.
